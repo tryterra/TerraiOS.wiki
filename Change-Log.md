@@ -1,0 +1,47 @@
+# TerraiOS Versions
+
+### 1.2.3
+- Fix on BG Delivery Activity 
+
+### 1.2.2
+- Custom NFC reading message
+
+### 1.2.1
+- Fix bug where if Freestyle Libre scan causes tag lost error, the app crashes
+
+### 1.2.0 
+- Custom Permissions Enum
+- New subscriptions data
+
+### 1.1.8
+- Permission requesting for speed data fix
+
+### 1.1.7
+- Fix bug where getActivity never returned unless mindfulness permission given
+- Speed samples for activity added
+
+### 1.1.6
+- Device data added for Freestyle Libre scan callback
+
+### 1.1.5
+- Background Delivery for every datatype added
+
+### 1.1.4
+- Freestyle Libre activation bug fix
+
+### 1.1.3
+- Fix bug for background delivery failing on first init
+
+### 1.1.2
+- Expose main functions to objC
+
+### 1.1.1
+- Bug fix on first initConnection crashing
+
+### 1.1.0 
+- Clean up developer experience.
+- No longer need to run `initConnection` on every app launch
+- Background delivery for Activity/Daily
+
+
+
