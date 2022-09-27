@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.2.4
+- Added extra detections for Body in Background Delivery
+
 ### 1.2.3
 - Fix on BG Delivery Activity 
 
