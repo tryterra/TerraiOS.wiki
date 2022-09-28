@@ -1,5 +1,10 @@
 # TerraiOS Versions
 
+### 1.2.6
+- Add step samples
+- Add user entered flag for steps
+- Add source gathering
+
 ### 1.2.5 
 - Fixed multiple inBed samples being ignored
 
