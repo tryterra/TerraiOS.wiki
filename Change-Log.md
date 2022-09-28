@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.2.5 
+- Fixed multiple inBed samples being ignored
+
 ### 1.2.4
 - Added extra detections for Body in Background Delivery
 
