@@ -1,7 +1,7 @@
 # TerraiOS Versions
 
 ### 1.2.7
-= Fix BG Delivery Combining Payloads
+- Fix BG Delivery Combining Payloads
 
 ### 1.2.6
 - Add step samples
