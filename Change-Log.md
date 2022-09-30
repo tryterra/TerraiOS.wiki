@@ -1,5 +1,9 @@
 # TerraiOS Versions
 
+### 1.2.8
+- Added Menstruation data
+- Added Glucose samples
+
 ### 1.2.7
 - Fix BG Delivery Combining Payloads
 
