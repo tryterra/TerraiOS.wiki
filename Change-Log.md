@@ -1,5 +1,23 @@
 # TerraiOS Versions
 
+### 1.2.14
+- Fixed a bug where routes data were not gathered correctly sometimes
+
+### 1.2.13
+- Allow Freestyle Libre scanning to be more robust (can move away from sensor and put back)
+
+### 1.2.12 
+- Fixed a bug where REM/CORE/DEEP sleep samples were not being assigned an InBed sample correctly
+
+### 1.2.11
+- Added support to iOS 16 sleep stages
+
+### 1.2.10
+- Increased redundancy to Background Delivery to make it trigger a lot more often
+
+### 1.2.9
+- Fixed a bug where Asleep Samples from Apple could be outside of in bed times
+
 ### 1.2.8
 - Added Menstruation data
 - Added Glucose samples
