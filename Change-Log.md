@@ -1,5 +1,65 @@
 # TerraiOS Versions
 
+### 1.3.7
+- Fix Background Delivery Hanging on Locked Devices
+
+### 1.3.6
+- Freestylelibre scans now return local timezone on timestamps
+
+### 1.3.5
+- Allow developers to take last reading for Body Data
+
+### 1.3.4
+- All TerraClient getters now return optionals
+
+### 1.3.3
+- Distance samples now added to daily payloads
+
+### 1.3.2 
+- Terra class is exposed to ObjC
+
+### 1.3.1 
+- Payload reference is now added to each payload sent to reference
+
+### 1.3.0
+- Terra class has been renamed to TerraManager
+- TerraManager class is now instantiated via Terra.instance(..) to provide a singleton class
+- Data is now returned to get functions as data payloads
+- All data getting requests now return a (success boolean), (data DataPayload) 
+
+### 1.2.25
+- Fixed a bug where toWebhook was not correct
+
+### 1.2.24
+- Expose a function to overwrite logging level in the SDK
+
+### 1.2.23
+- Make data fields nullable for data models
+
+### 1.2.22
+- Fixed a bug where FSL Pro/H scans returned erratic values instead of 0 for the first hour of activation
+
+### 1.2.21
+- Fixed a bug where FSL Pro/H scans were returning old data passed 3 days of scanning
+
+### 1.2.20
+- Added support to remove duplicated data to be sent to webhook from background delivery
+
+### 1.2.19
+- Fixed a bug where upload_type was being mapped to Double instead of Int
+
+### 1.2.18
+- Updated Terra V2 Models
+
+### 1.2.17
+- Fixed a bug where steps data were always returning 0 in daily
+
+### 1.2.16
+- Added support for Vo2Max Data in Body
+
+### 1.2.15
+- Added Sleep sessions aggregations to match Apple Health's sleep data display
+
 ### 1.2.14
 - Fixed a bug where routes data were not gathered correctly sometimes
 
