@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.3.8
+- Added Libre 1 Calibration Algorithm
+
 ### 1.3.7
 - Fix Background Delivery Hanging on Locked Devices
 
