@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.3.9
+- Added missing permissions for Activity and Daily type
+
 ### 1.3.8
 - Added Libre 1 Calibration Algorithm
 
