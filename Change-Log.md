@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.3.10
+- Fixed a bug where one version of Libre 1 was not calibrated correctly
+
 ### 1.3.9
 - Added missing permissions for Activity and Daily type
 
