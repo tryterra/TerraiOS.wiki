@@ -1,5 +1,10 @@
 # TerraiOS Versions
 
+### 1.3.11
+- Added trend data calibration
+- Added Interbeats data for Body
+- Added Distance in swimming indoors
+
 ### 1.3.10
 - Fixed a bug where one version of Libre 1 was not calibrated correctly
 
