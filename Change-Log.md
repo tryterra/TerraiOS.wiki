@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.3.12
+- Fixed a bug where getBody does not return correctly sometimes
+
 ### 1.3.11
 - Added trend data calibration
 - Added Interbeats data for Body
