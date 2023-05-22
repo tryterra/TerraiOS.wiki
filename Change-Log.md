@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.3.13
+- Fixed a bug where Libre Pro trends do not get calibrated sometimes
+
 ### 1.3.12
 - Fixed a bug where getBody does not return correctly sometimes
 
