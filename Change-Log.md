@@ -1,5 +1,10 @@
 # TerraiOS Versions
 
+### 1.3.14
+- Trigger events are made independent (i.e Activity, Daily, Sleep, etc. can trigger on their own more often)
+- Fixed a bug where Menstruation data were not triggered by Background Delivery properly
+- Fixed a bug where `Terra.instance` method did not recreate a new instance every time.
+
 ### 1.3.13
 - Fixed a bug where Libre Pro trends do not get calibrated sometimes
 
