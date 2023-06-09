@@ -1,5 +1,10 @@
 # TerraiOS Versions
 
+### 1.3.15
+- Significantly improve chunking request times
+- Restart chunks if app was killed while chunking request is made
+- Resolve SEGFAULT on Swift deallocs
+
 ### 1.3.14
 - Trigger events are made independent (i.e Activity, Daily, Sleep, etc. can trigger on their own more often)
 - Fixed a bug where Menstruation data were not triggered by Background Delivery properly
