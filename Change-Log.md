@@ -1,5 +1,9 @@
 # TerraiOS Versions
 
+### 1.3.16
+- Fixed a bug where chunked requests had days being missed
+- Support custom permissions on app reinstall
+
 ### 1.3.15
 - Significantly improve chunking request times
 - Restart chunks if app was killed while chunking request is made
