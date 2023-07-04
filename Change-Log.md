@@ -1,5 +1,11 @@
 # TerraiOS Versions
 
+### 1.3.18
+- Fixed a bug where background delivery would not execute on first app open
+
+### 1.3.17
+- Allow background delivery to persist on app uninstall and reinstall
+
 ### 1.3.16
 - Fixed a bug where chunked requests had days being missed
 - Support custom permissions on app reinstall
