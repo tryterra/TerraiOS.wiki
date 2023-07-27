@@ -1,5 +1,17 @@
 # TerraiOS Versions
 
+### 1.3.22
+- Added support for indoors swimming laps
+
+### 1.3.21
+- Fixed a bug where if a sleep session had multiple inbed samples, it would aggregate it as one
+
+### 1.3.20
+- Fixed a null pointer issue for activity data collection
+
+### 1.3.19
+- Updated Backend models to match Terra API backend
+
 ### 1.3.18
 - Fixed a bug where background delivery would not execute on first app open
 
