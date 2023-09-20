@@ -1,5 +1,29 @@
 # TerraiOS Versions
 
+### 1.4.6
+- Added integrations with ECG data, stand hours, and wheelchair distance
+
+### 1.4.5
+- Updated Terra data models to latest versions
+
+### 1.4.4
+- Fixed a bug where respiratory rate data would not sync correctly
+
+### 1.4.3
+- Fixed a bug where sleep data would be overwritten on subsequent days
+
+### 1.4.2
+- Added option to not use background tasks when an internet connection is unavailable
+
+### 1.4.1
+- Added faster background syncing when the user re-establishes an internet connection
+
+### 1.4.0
+- Added big improvements to background delivery speeds
+
+### 1.3.23
+- Added oxygen data to Daily payloads
+
 ### 1.3.22
 - Added support for indoors swimming laps
 
