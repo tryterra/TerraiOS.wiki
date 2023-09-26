@@ -1,5 +1,11 @@
 # TerraiOS Versions
 
+### 1.4.8
+- Ensures that HealthKit permission requests are executed on the main thread
+
+### 1.4.7
+- Allow Freestylelibre Activation to propagate sensor state properly
+
 ### 1.4.6
 - Added integrations with ECG data, stand hours, and wheelchair distance
 
