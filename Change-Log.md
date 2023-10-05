@@ -3,6 +3,7 @@
 ### 1.4.9
 - Resolve a bug where getMenstruation may crash your app.
 - Ensure strong reference cycle for background delivery retrieval reliability
+- Updated Resources Enum for our REST API integrations
 
 ### 1.4.8
 - Ensures that HealthKit permission requests are executed on the main thread
