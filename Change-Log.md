@@ -1,5 +1,10 @@
 # TerraiOS Versions
 
+### 1.5.0
+- Update to use iOS 17.0
+- Add cycling power, cycling speed, cycling cadence and running power
+- Expose withSamples parameter when requests are made
+
 ### 1.4.9
 - Resolve a bug where getMenstruation may crash your app.
 - Ensure strong reference cycle for background delivery retrieval reliability
