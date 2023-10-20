@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.5.1
+- Fix a crash that occurs on iOS 16 for getActivity / getDaily
+
 ### 1.5.0
 - Update to use iOS 17.0
 - Add cycling power, cycling speed, cycling cadence and running power
