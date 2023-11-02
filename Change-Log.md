@@ -1,5 +1,8 @@
 # TerraiOS Versions
 
+### 1.5.2
+- Prioritise Apple Watch for sleep data
+
 ### 1.5.1
 - Fix a crash that occurs on iOS 16 for getActivity / getDaily
 
