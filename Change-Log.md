@@ -1,5 +1,10 @@
 # TerraiOS Versions
 
+### 1.5.3
+- Add context to Apple Heart Rate samples
+- Add Workout Kit (allowing pushing planned workouts)
+- Resolve memory corruption error in background syncs
+
 ### 1.5.2
 - Prioritise Apple Watch for sleep data
 
@@ -236,6 +241,4 @@
 - Clean up developer experience.
 - No longer need to run `initConnection` on every app launch
 - Background delivery for Activity/Daily
-
-
 
