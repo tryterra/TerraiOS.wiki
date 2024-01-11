@@ -1,9 +1,14 @@
 # TerraiOS Versions
 
-### 1.5.3
+### 1.6.0
+- Add localised error
+- Resolved a bug where data were not syncing if same SDK was used in two apps on same device
+
+### 1.5.3 (Swift 5.9)
 - Add context to Apple Heart Rate samples
 - Add Workout Kit (allowing pushing planned workouts)
 - Resolve memory corruption error in background syncs
+
 
 ### 1.5.2
 - Prioritise Apple Watch for sleep data
