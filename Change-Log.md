@@ -1,5 +1,11 @@
 # TerraiOS Versions
 
+### 1.6.2
+- Fixed a bug where Health Kit requests could crash due to 0 types requested
+
+### 1.6.1
+- Fixed a bug where hr Context were not send correctly
+
 ### 1.6.0
 - Add localised error
 - Resolved a bug where data were not syncing if same SDK was used in two apps on same device
