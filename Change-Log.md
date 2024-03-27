@@ -1,5 +1,13 @@
 # TerraiOS Versions
 
+### 1.6.4
+- Introduce Wrist Temperature
+- Correctly request for Cycling Speed Permission
+- Fixed a bug where Speed samples were not given for some workouts
+
+### 1.6.2
+- Enable Backfilling remotely. You can now trigger a backfill on our server, and the SDK will trigger it on initialisation!
+
 ### 1.6.2
 - Fixed a bug where Health Kit requests could crash due to 0 types requested
 
