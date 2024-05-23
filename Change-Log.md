@@ -1,5 +1,17 @@
 # TerraiOS Versions
 
+### 1.6.8
+- Fix a bug with activation for Freestylelibre 1
+
+### 1.6.7
+- Allow setting of ignored sources from Apple Health
+
+### 1.6.6 
+- Add Wrist Temperature as part of Temperature custom permission 
+
+### 1.6.5
+- Fix a bug where Wrist Temperature could return 0 when it should be null
+
 ### 1.6.4
 - Introduce Wrist Temperature
 - Correctly request for Cycling Speed Permission
