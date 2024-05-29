@@ -1,4 +1,9 @@
 # TerraiOS Versions
+### 1.6.10 
+- Improve reliability for background delivery
+
+### 1.6.9
+- Fix getBody to retrieve Weight/Height information correctly
 
 ### 1.6.8
 - Fix a bug with activation for Freestylelibre 1
