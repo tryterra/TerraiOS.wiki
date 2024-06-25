@@ -1,4 +1,14 @@
 # TerraiOS Versions
+
+### 1.6.13
+- Resolve Sleep data from Ultrahuman into Health Kit not properly retrieved
+
+### 1.6.12
+- Resolve some cases when sleep data request hanging
+
+### 1.6.11
+- Resolve HKSampleSeries query not returning information as previously
+
 ### 1.6.10 
 - Improve reliability for background delivery
 
