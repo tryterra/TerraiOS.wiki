@@ -1,5 +1,29 @@
 # TerraiOS Versions
 
+### 1.6.21
+- Added floor samples to daily
+
+### 1.6.20
+- Added PostWorkout to Health Kit (only supports start time, end time, device, calories and distance)
+
+### 1.6.19
+- Compute workout duration for daily payloads manually
+
+### 1.6.18
+- Improvement to extracting sleep sessions from sleep samples 
+
+### 1.6.17
+- Fixed a bug where Daily Summary (Stand Hours) were not correctly retrieved
+
+### 1.6.16
+- Included dSYMs into XCFramework
+
+### 1.6.15
+- Basal Energy added to Workouts 
+
+### 1.6.14
+- Fixed a bug where steps from activity payloads were not syncing if they occurred with part of its time interval not within the activity
+
 ### 1.6.13
 - Resolve Sleep data from Ultrahuman into Health Kit not properly retrieved
 
