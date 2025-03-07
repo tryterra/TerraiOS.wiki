@@ -1,5 +1,18 @@
 # TerraiOS Versions
 
+### 1.6.25
+- Samples from a workout are now fixed to the workout and not to a time period the workout was done for
+- Fix an issue where net active calories may be off for a day
+
+### 1.6.24
+- Added extra limitations to background triggers (specifically regarding which datatypes to observe) to conserve battery usage
+
+### 1.6.23
+- Fix a bug where laps samples in workouts may not contain the full lap information
+
+### 1.6.22
+- Fix an issue where getSleep causing a crash due to bad memory access
+
 ### 1.6.21
 - Added floor samples to daily
 
